@@ -1,0 +1,7 @@
+# Tools and settings for this repo; tasks go in .mise/tasks/, one file each.
+[settings]
+# Cooldown for tool upgrades (policies/project_standards.md in rhizomatics/hq)
+minimum_release_age = "7d"
+
+[tools]
+prek = "latest"
