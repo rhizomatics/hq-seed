@@ -38,7 +38,7 @@ Use the best skills for the job rather than building from scratch - these may be
 
 Security auditing is a good example, where skills developed by cyber security experts working with agents are likely to outperform what a non-expert and agent produce.
 
-Focus on selecting the best specialists, and keeping watch over their performance, obsolesence, better alternatives and gaps that might need other reusable skills, or new skills owned by the HQ.
+Focus on selecting the best specialists, and keeping watch over their performance, obsolescence, better alternatives and gaps that might need other reusable skills, or new skills owned by the HQ.
 
 ### Counter Example
 
