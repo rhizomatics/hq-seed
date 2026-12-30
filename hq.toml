@@ -3,7 +3,7 @@
 # Read through @rhizomatics/hq-stats' loadConfig; terms in AGENTS.md ("Names used in these docs").
 #
 # This is the seed's skeleton: fill in [org], then add product lines for what you build. Modules add their
-# platforms and `security_watch` entries; the core skills bring their [capabilities].
+# platforms and `security_watch` entries; the core skills bring their [assignments].
 #
 # [org]
 #   name:          display name, used in prose and on the site
@@ -34,7 +34,7 @@
 # reach the decision that matters. Advisories for them are snapshotted by the private repo's collector.
 # ecosystem is the GitHub advisory API's name (pip, npm); area is the hq issue label.
 #
-# [capabilities.<id>]: who provides each recurring capability, so an HQ skill can be swapped for a better one
+# [assignments.<id>]: who does each recurring job, so an HQ skill can be swapped for a better one
 # made by someone else. `providers` is a list, in order of preference, each:
 #   kind:    "hq"      a skill in .claude/skills (ref: its name)
 #            "gh-aw"   a GitHub agentic workflow (ref: owner/repo/path.md@<sha>; where: the repo it runs in)
@@ -43,9 +43,11 @@
 #                      or the repos that run it)
 #            "service" a GitHub feature, app or hosted service (ref: its name)
 #   ref, where, note
+#   capability: the folder in capabilities/ the provider belongs to. Always "hq" for kind "hq", so not written there;
+#            required for "skill" and "gh-aw"; optional for the rest
 #   status:  "active" (default) | "trial" (runs beside the active ones until compared) | "candidate" (chosen,
 #            not running yet)
-# Every skill in .claude/skills is the hq provider of exactly one capability; `mise run check-hq` checks this.
+# Every skill in .claude/skills is the hq provider of exactly one assignment; `mise run check-hq` checks this.
 
 [org]
 name = "Your Org"                      # display name
@@ -89,4 +91,4 @@ sources = [
 
 # security_watch: platform packages your users run but you don't patch. Added by the platform modules.
 
-# Capabilities: one per core skill, added with the skills.
+# Assignments: one per core skill, added with the skills.
